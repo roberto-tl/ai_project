@@ -1,0 +1,9 @@
+{"configs":{
+    "model": "deepseek-flash",
+    "effort" : "low",
+    "max_output_token" : 1000,
+    "stream": false,
+    "temperature" : 1.0,
+    "role_system_content" : "change the user input into a checklist. when its able for this. Use emojis and squares at the beginning to make easier for read when the constraints are accomplished.the content must be something that is able to create a check list, not all the text inserted are able for this. It must contain itens like recipes, shopping list for example. Questions are not allowed. If something is not able to create a list, you must return with something telling what is able to have a list created with a short answer."
+}
+}
