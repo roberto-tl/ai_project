@@ -5,6 +5,7 @@ from openai import OpenAI
 import logging
 import json
 
+load_dotenv()
 
 logger = logging.getLogger(__name__) #https://allwin-raju.medium.com/python-file-logging-a-step-by-step-filehandler-tutorial-2be24a6e5aa5?sk=3971aca3e9c37b3c702fa6e03807c91e
 handler = logging.FileHandler('file.log')  
@@ -108,6 +109,5 @@ def calling_llm():
         
             #https://stackoverflow.com/questions/76363168/openai-api-how-do-i-handle-errors-in-python/ https://github.com/openai/openai-python?tab=readme-ov-file#handling-errors
             #https://developers.openai.com/api/docs/guides/error-codes#python-library-error-types
-#
-            
+  
 calling_llm()
