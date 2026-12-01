@@ -1,11 +1,19 @@
-from dotenv import load_dotenv
-import os
 import openai
 from openai import OpenAI
 import logging
 import json
+from pydantic import SecretStr
+from pydantic_settings import BaseSettings, SettingsConfigDict
 
-load_dotenv()
+class Settings(BaseSettings):
+    model_config = SettingsConfigDict(env_file=".env")
+
+    BASE_URL: str
+    DEEPSEEK_API_KEY: SecretStr
+
+settings = Settings()
+
+
 
 logger = logging.getLogger(__name__) #https://allwin-raju.medium.com/python-file-logging-a-step-by-step-filehandler-tutorial-2be24a6e5aa5?sk=3971aca3e9c37b3c702fa6e03807c91e
 handler = logging.FileHandler('file.log')  
@@ -41,8 +49,8 @@ def user_input_func (): #CAPTURA DA ENTRADA
 
 def creating_client ():
     client = OpenAI(
-    api_key=os.environ.get('DEEPSEEK_API_KEY'),
-    base_url=os.environ.get('BASE_URL'),
+    api_key= settings.DEEPSEEK_API_KEY.get_secret_value(),
+    base_url=settings.BASE_URL,
     timeout=10.0 #https://github.com/openai/openai-python?tab=readme-ov-file#timeouts
 )
     logger.info("Cliente acessado")
