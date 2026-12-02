@@ -1,6 +1,6 @@
 # P0 - PRIMEIRO FLUXO COM LLM
 
-[![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=FFD43B)](https://www.python.org/) [![DeepSeek](https://img.shields.io/badge/DeepSeek-4D6BFE?style=for-the-badge&logo=deepseek&logoColor=white)](https://www.deepseek.com/) [![GitHub Repo](https://img.shields.io/badge/github-repo-blue?logo=github)](https://github.com/seu-usuario/seu-repositorio)
+[![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=FFD43B)](https://www.python.org/) [![DeepSeek](https://img.shields.io/badge/DeepSeek-4D6BFE?style=for-the-badge&logo=deepseek&logoColor=white)](https://www.deepseek.com/) [![GitHub Repo](https://img.shields.io/badge/github-repo-blue?logo=github)]((https://github.com/roberto-tl/ai_project))
 
 ## Índice
 
