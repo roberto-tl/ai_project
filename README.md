@@ -1,6 +1,6 @@
 # P0 - PRIMEIRO FLUXO COM LLM
 
-[![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=FFD43B)](https://www.python.org/) [![DeepSeek](https://img.shields.io/badge/DeepSeek-4D6BFE?style=for-the-badge&logo=deepseek&logoColor=white)](https://www.deepseek.com/) [![GitHub Repo](https://img.shields.io/badge/github-repo-blue?logo=github)]((https://github.com/roberto-tl/ai_project))
+[![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=FFD43B)](https://www.python.org/) [![DeepSeek](https://img.shields.io/badge/DeepSeek-4D6BFE?style=for-the-badge&logo=deepseek&logoColor=white)](https://www.deepseek.com/) [![GitHub Repo](https://img.shields.io/badge/github-repo-blue?logo=github)](https://github.com/roberto-tl/ai_project)
 
 ## Índice
 
@@ -180,7 +180,7 @@ Caso o limite de token (max_output_token) seja baixo, a resposta gerada será pe
 
 ## Link para o vídeo
 
- - colocar o link do youtube não listado
+ - [Link Vídeo](https://www.youtube.com/watch?v=SgcrrSyvG_g)
 
  
 
